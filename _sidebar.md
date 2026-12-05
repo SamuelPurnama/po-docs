@@ -26,3 +26,8 @@
   * Privacy and Settings
     * [Keeping a Talk Private](task-keep-talks-private.md)
     * [Choosing Your Notifications](task-notifications.md)
+
+* **Part 3 · Reference**
+  * [Glossary](reference-glossary.md)
+  * [Settings Reference](reference-settings.md)
+  * [Messages and What to Do](reference-messages.md)

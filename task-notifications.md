@@ -55,3 +55,7 @@ Your choices are saved as soon as you make them.
 ## Result
 
 Po sends only the notifications you chose, at the times you chose.
+
+---
+
+**Next:** You have finished Part 2. To look up a word, a setting, or a message, go to Part 3, starting with the [Glossary](reference-glossary.md).

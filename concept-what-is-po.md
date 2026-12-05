@@ -38,6 +38,8 @@ Po aims to help users communicate more clearly, not change their natural voice o
 | **Feedback** | What Po tells the user about a talk: what went well and what to try differently. |
 | **Voice sample** | A short recording of the user speaking, made once during setup, so Po can recognize their voice. |
 
+For more of Po's words, see the [Glossary](reference-glossary.md).
+
 ---
 
 **Next:** [How Po Works](concept-how-po-works.md)
