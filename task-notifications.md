@@ -58,4 +58,4 @@ Po sends only the notifications you chose, at the times you chose.
 
 ---
 
-**Next:** You have finished Part 2. For quick answers, go to Part 3, starting with the [Frequently Asked Questions](reference-faq.md).
+**Next:** You have finished Part 2. For quick answers, go to [Part 3 · Reference](reference.md).
