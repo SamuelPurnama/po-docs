@@ -28,6 +28,7 @@
     * [Choosing Your Notifications](task-notifications.md)
 
 * **Part 3 · Reference**
+  * [Frequently Asked Questions](reference-faq.md)
   * [Glossary](reference-glossary.md)
-  * [Settings Reference](reference-settings.md)
-  * [Messages and What to Do](reference-messages.md)
+  * [Troubleshooting](reference-troubleshooting.md)
+  * [Changelog](reference-changelog.md)

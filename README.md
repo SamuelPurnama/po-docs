@@ -16,7 +16,7 @@ The documentation has three parts. Read Part 1 to understand Po, use Part 2 when
 |---|---|---|
 | **Part 1 · Conceptual Overview** | What Po is, how it works, the speaking skills it looks at, what its scores mean, and how it handles your privacy. Read it once, before your first recording. | [What Is Po?](concept-what-is-po.md) |
 | **Part 2 · Task Documentation** | Step-by-step instructions with screenshots: installing Po, setting it up, recording a talk, reviewing feedback, and keeping talks private. | [Overview of Tasks](task-index.md) |
-| **Part 3 · Reference** | Quick answers: what Po's words mean, what every setting does and its default, and what each message means and what to do. | [Glossary](reference-glossary.md) |
+| **Part 3 · Reference** | Quick answers: common questions, what Po's words mean, how to fix problems, and what changed in each version. | [Frequently Asked Questions](reference-faq.md) |
 
 ## Where to Start
 
@@ -24,7 +24,8 @@ The documentation has three parts. Read Part 1 to understand Po, use Part 2 when
 - **You have Po and want to record your first talk.** Go to [Recording a Talk](task-record-a-talk.md).
 - **You recorded a talk and want to understand the feedback.** Read [Core Concepts](concept-core-concepts.md), then follow [Reviewing a Talk's Feedback](task-review-a-talk.md).
 - **You want to know what Po keeps and sends.** Read [Privacy and Consent](concept-privacy-and-consent.md).
-- **Po shows a message you don't understand.** Look it up in [Messages and What to Do](reference-messages.md).
+- **You have a quick question.** Check the [Frequently Asked Questions](reference-faq.md).
+- **Something isn't working, or Po shows a message you don't understand.** Look it up in [Troubleshooting](reference-troubleshooting.md).
 
 ## How These Pages Are Written
 

@@ -50,6 +50,19 @@
     .markdown-section h2 + h3 { margin-top: 1.2rem; }
 
     .markdown-section table { display: table; width: 100%; }
+
+    /* Part 3 reference tables: the same column widths in every table on a page,
+       so each term, setting, or message lines up and the reader knows where to look */
+    .markdown-section:has(> h1#glossary) table,
+    .markdown-section:has(> h1#troubleshooting) table { table-layout: fixed; }
+    .markdown-section:has(> h1#glossary) th:nth-child(1) { width: 20%; }
+    .markdown-section:has(> h1#glossary) th:nth-child(2) { width: 38%; }
+    .markdown-section:has(> h1#glossary) th:nth-child(3) { width: 22%; }
+    .markdown-section:has(> h1#glossary) th:nth-child(4) { width: 20%; }
+    .markdown-section:has(> h1#troubleshooting) th:nth-child(1) { width: 34%; }
+    .markdown-section:has(> h1#troubleshooting) th:nth-child(2) { width: 33%; }
+    .markdown-section:has(> h1#troubleshooting) th:nth-child(3) { width: 33%; }
+    .markdown-section td { overflow-wrap: anywhere; }
     .markdown-section th { background: var(--po-paper); }
     .markdown-section kbd { border: 1px solid #ccc; border-radius: 4px; padding: 0 4px; }
   </style>
