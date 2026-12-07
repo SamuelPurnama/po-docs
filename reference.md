@@ -11,7 +11,6 @@ This part of the documentation is for looking things up. Use it when you have a 
 | Page | Use it when you want to… | Example question it answers |
 |---|---|---|
 | [Frequently Asked Questions](reference-faq.md) | Get a short answer to a common question | "Does Po record all day?" |
-| [Glossary](reference-glossary.md) | Look up a word Po shows on its screens | "What does WORTH A LOOK mean?" |
 | [Troubleshooting](reference-troubleshooting.md) | Fix a problem or understand a message | "My talk says *Po couldn't check this one*. What do I do?" |
 | [Changelog](reference-changelog.md) | See what changed in each version of Po | "What's new in version 1.7?" |
 

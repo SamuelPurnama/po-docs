@@ -62,4 +62,4 @@ Yes. On the **Practice** page, tap **What do you want to practise?** and describ
 
 ---
 
-**See also:** [Glossary](reference-glossary.md) · [Troubleshooting](reference-troubleshooting.md) · [Changelog](reference-changelog.md)
+**See also:** [Troubleshooting](reference-troubleshooting.md) · [Changelog](reference-changelog.md)

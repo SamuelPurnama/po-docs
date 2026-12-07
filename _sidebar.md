@@ -30,6 +30,5 @@
 * **Part 3 · Reference**
   * [Overview of Reference](reference.md)
   * [Frequently Asked Questions](reference-faq.md)
-  * [Glossary](reference-glossary.md)
   * [Troubleshooting](reference-troubleshooting.md)
   * [Changelog](reference-changelog.md)

@@ -60,4 +60,4 @@ The first TestFlight version.
 
 ---
 
-**See also:** [Frequently Asked Questions](reference-faq.md) · [Glossary](reference-glossary.md) · [Troubleshooting](reference-troubleshooting.md)
+**See also:** [Frequently Asked Questions](reference-faq.md) · [Troubleshooting](reference-troubleshooting.md)
