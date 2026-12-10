@@ -2,9 +2,9 @@
 
 <span class="audience">Part 3 · Reference · For: Po users</span>
 
-*Applies to: Po 1.7 · Last updated: December 4, 2026*
+*Applies to: Po 1.7 · Last updated: December 8, 2026*
 
-This part of the documentation is for looking things up. Use it when you have a quick question while using Po, see a word or message you don't understand, or want to know what changed in a new version. For background, see [Part 1](concept-what-is-po.md). For step-by-step instructions, see [Part 2](task-index.md).
+This part of the documentation is for looking things up. Use it when you have a quick question while using Po, see a message you don't understand, or want to know what changed in a new version. For background, see [Part 1](concept-what-is-po.md). For step-by-step instructions, see [Part 2](task-index.md).
 
 ## Reference Pages
 

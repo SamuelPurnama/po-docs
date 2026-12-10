@@ -5,7 +5,7 @@
 * **Part 1 · Conceptual Overview**
   * [What Is Po?](concept-what-is-po.md)
   * [How Po Works](concept-how-po-works.md)
-  * [Elements of Spoken Communication](concept-speaking-elements.md)
+  * [Understanding the Elements of Spoken Communication](concept-speaking-elements.md)
   * [Core Concepts](concept-core-concepts.md)
   * [Main Parts of Po](concept-parts-of-po.md)
   * [Privacy and Consent](concept-privacy-and-consent.md)

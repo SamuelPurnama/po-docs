@@ -71,9 +71,9 @@ Sometimes Po writes down the wrong word, and the feedback is about something you
 ### To Practice a Moment Right Away (Optional)
 
 1. Open a coaching card.
-2. At the bottom of the card, tap **Practise this** **(2)**.
+2. At the bottom of the card, tap **Practice this** **(2)**.
 
-   ![The bottom of an open card, with the Practise this button marked 2](images/talk-card-practise-this.png)
+   ![The bottom of an open card, with the Practice this button marked 2](images/talk-card-practice-this.png)
 
    Po prepares a short practice based on that moment. See [Practicing for an Upcoming Talk](task-practice.md).
 

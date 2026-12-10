@@ -18,9 +18,9 @@ You need:
 !> Before you record, ask the people in the conversation if it's OK. In some places, recording people without their permission is against the law.
 
 1. Open **Po Speech**.
-2. On the **Talks** page, tap the round maroon button with the microphone at the bottom right **(2)**.
+2. On the **Talks** page, tap **Record** at the bottom right **(2)**.
 
-   ![The bottom of the Talks page with the round record button marked 2](images/talks-record-button.png)
+   ![The bottom of the Talks page with the Record button marked 2](images/talks-record-button.png)
 
    The button stretches into a dark bar that says **Slide to stop**. Under it, "Starting the microphone" changes to a small dot and a running clock, and iOS shows an orange dot at the top of the screen. Po's speech bubble says "I'm listening."
 

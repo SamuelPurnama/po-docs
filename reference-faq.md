@@ -2,7 +2,7 @@
 
 <span class="audience">Part 3 · Reference · For: Po users</span>
 
-*Applies to: Po 1.7 · Last updated: December 4, 2026*
+*Applies to: Po 1.7 · Last updated: December 8, 2026*
 
 Short answers to the questions Po users ask most, grouped by topic. Each answer links to the page with the full steps.
 
@@ -58,7 +58,7 @@ A few times a day. When you reach the limit, Po says how many you did, for examp
 
 ### Can I practice for a specific talk?
 
-Yes. On the **Practice** page, tap **What do you want to practise?** and describe it, for example "My final interview at a bank on Friday." → [Practicing for an Upcoming Talk](task-practice.md)
+Yes. On the **Practice** page, tap **What do you want to practice?**, then **Start planning**, and describe it, for example "My final interview at a bank on Friday." → [Practicing for an Upcoming Talk](task-practice.md)
 
 ---
 

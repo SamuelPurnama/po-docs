@@ -2,7 +2,7 @@
 
 <span class="audience">Part 3 · Reference · For: Po users</span>
 
-*Applies to: Po 1.7 · Last updated: December 6, 2026*
+*Applies to: Po 1.7 · Last updated: December 10, 2026*
 
 Fixes for the problems Po users run into most, grouped by topic. Each answer explains why the problem happens, how to fix it, and what to try if the first fix doesn't work. If Po shows a message, the heading quotes it, so you can search for the exact words.
 
@@ -20,7 +20,7 @@ Po adds a talk only when it recorded someone speaking. This usually happens for 
 
 To make sure your next talk is recorded:
 
-1. Before the conversation starts, tap the round record button at the bottom right of the **Talks** page.
+1. Before the conversation starts, tap **Record** at the bottom right of the **Talks** page.
 2. Check that the bar says **Slide to stop** and shows a running clock.
 3. Leave the recording unmuted until the conversation ends.
 
