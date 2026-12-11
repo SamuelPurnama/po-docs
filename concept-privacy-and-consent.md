@@ -2,7 +2,7 @@
 
 <span class="audience">Part 1 · Conceptual Overview · For: anyone new to Po, before the first recording</span>
 
-Po stores voice recognition data and some speech analysis on the iPhone. You can control recording by choosing when to start and stop, muting a recording, and changing your privacy settings. For personalized coaching, Po sends conversation text to external AI services. Your own voice may also be sent to an external transcription service when **More accurate words** is turned on. Since other people's voices may be recorded, you should obtain any consent required before recording conversations.
+Po stores voice recognition data and some speech analysis on your iPhone. You can control recording by choosing when to start and stop, muting a recording, and changing your privacy settings. For personalized coaching, Po sends conversation text to external AI services. Your own voice may also be sent to an external transcription service when **More accurate words** is turned on. Since other people's voices may be recorded, you should obtain any consent required before recording conversations.
 
 ## Asking for Consent
 
@@ -18,13 +18,13 @@ Asking can be simple. Po suggests saying:
 
 > "I'm recording to coach my speaking. Tell me if you'd rather not."
 
-## What Stays on the iPhone
+## What Stays on Your iPhone
 
 - **The voice print**, a description of how your voice sounds, made from the voice sample in setup. It is a list of numbers, not a recording, and it is never sent anywhere.
 - **Recordings**, until you delete them or chooses a time for Po to delete them automatically. Other people's voices in a recording are silenced after one day.
 - **Transcripts**, the written words of each conversation.
 
-## What Leaves the iPhone
+## What Leaves Your iPhone
 
 - **The words of each conversation**, including other people's words, go to Po's server and to an AI service (OpenAI), which writes the feedback. Your own words also go to a second AI service (Anthropic), which names and organizes conversations.
 - **Your own voice** goes to Po's server and a transcription service (ElevenLabs) for a more accurate transcript, only while **More accurate words** is on. Other people's voices are silenced before it is sent.
@@ -50,4 +50,4 @@ The task [Keeping a Talk Private](task-keep-talks-private.md) shows the steps fo
 
 ---
 
-**Next:** You have finished Part 1. Go to the [Overview of Tasks](task-index.md).
+**Next:** [Understanding the Elements of Spoken Communication](concept-speaking-elements.md)

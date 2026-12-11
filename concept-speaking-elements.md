@@ -50,7 +50,7 @@ Po uses these elements to identify speaking patterns that may affect communicati
 
 ## Where These Elements Appear in Po
 
-After each conversation, Po shows five of these elements as simple bars under **How it sounded**: **Pace**, **Pauses**, **Tone**, **Stress**, and **Rhythm**. Each bar has a shaded area that is easy for listeners and a dot that marks where you are. Filler words appear as their own feedback card when they come up often.
+After each conversation, Po shows five of these elements as simple bars under **How it sounded**: **Pace**, **Pauses**, **Tone**, **Stress**, and **Rhythm**. Each bar has a green shaded area, labeled **easy for listeners** in Po, that shows the range most listeners find comfortable to follow, and a dot that marks where you were. For example, on the **Pace** bar, a dot to the left of the green area means you spoke more slowly than that range, and a dot to the right means you spoke faster. Filler words appear as their own feedback card when they come up often.
 
 ![The How it sounded section of a talk, with bars for pace, pauses, tone, stress, and rhythm](images/talk-how-it-sounded.png)
 

@@ -85,7 +85,12 @@ After a day, the button disappears, but you can still play the talk back. For us
 
 The talk was marked as personal. Po deleted its words, recording, moments, and clips from your iPhone, and it no longer counts in your scores. A personal talk can't be brought back, because its words and recording are already gone.
 
-To avoid this, check the menu carefully before you tap **This was personal**. If you only want to remove other people's words, use **Delete their words, keep mine** instead. → [Keeping a Talk Private](task-keep-talks-private.md)
+To avoid marking a talk as personal by mistake:
+
+- **This was personal** is in the menu that opens when you touch and hold a talk on the **Talks** page, or tap the **⋯** button at the top right of a talk's page. Other options, such as **Delete conversation**, are in the same menu, so read each one before you tap it.
+- Before anything is deleted, Po asks "Delete it as personal?" If you chose it by mistake, tap **Cancel**.
+
+If you only want to remove what other people said, use **Delete their words, keep mine** instead. It's in the **⋯** menu on the talk's page, and under **Who said what** in the transcript. It deletes only other people's lines and voices. Your own words and Po's feedback stay, and the talk still counts in your scores. → [Keeping a Talk Private](task-keep-talks-private.md)
 
 ## Transcript and Voice
 
@@ -174,4 +179,4 @@ Notifications can be turned off in two places: in iOS, and inside Po.
 
 ---
 
-**See also:** [Frequently Asked Questions](reference-faq.md) · [Changelog](reference-changelog.md)
+**See also:** [Frequently Asked Questions](reference-faq.md) · [Release Notes](reference-release-notes.md)

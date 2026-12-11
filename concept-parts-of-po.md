@@ -6,7 +6,7 @@ Po organizes its main features into two main pages, **Talks** and **Practice**, 
 
 ![Po's Talks page with five parts marked: 1, the Talks and Practice switch; 2, the Record button; 3, the You button; 4, Your scores; 5, a conversation](images/talks-parts.png)
 
-In the picture: **(1)** the switch between Talks and Practice, **(2)** the Record button, **(3)** the button that opens **You**, **(4)** the scores, which open the Score pages, and **(5)** a conversation, which opens its Conversation page.
+In the image: **(1)** the switch between Talks and Practice, **(2)** the Record button, **(3)** the button that opens **You**, **(4)** the scores, which open the Score pages, and **(5)** a conversation, which opens its Conversation page.
 
 ## Talks
 
@@ -36,8 +36,8 @@ You can also open a separate **You** area, from the person icon at the top of th
 
 ## Lock Screen
 
-You can also start and stop a recording from the iPhone's Lock Screen without opening Po.
+You can also start and stop a recording from your iPhone's Lock Screen without opening Po.
 
 ---
 
-**Next:** [Privacy and Consent](concept-privacy-and-consent.md)
+**Next:** You have finished Part 1. Go to the [Overview of Tasks](task-index.md).

@@ -23,9 +23,9 @@ If you tapped **Don't Allow** during setup, a **Let Po Coach You** card appears 
 ## To Choose Which Notifications You Get
 
 1. On the main page, tap the person icon at the top right. The You page opens.
-2. Under **Messages**, tap **Notifications** **(2)**.
+2. Under **Messages**, tap **Notifications** **(1)**.
 
-   ![The Messages section of the You page, with the Notifications row marked 2](images/you-notifications.png)
+   ![The Messages section of the You page, with the Notifications row marked 1](images/you-notifications.png)
 
    The **Notifications** page opens.
 

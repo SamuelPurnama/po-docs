@@ -32,4 +32,4 @@ The resulting coaching report includes what went well, suggestions supported by 
 
 ---
 
-**Next:** [Understanding the Elements of Spoken Communication](concept-speaking-elements.md)
+**Next:** [Privacy and Consent](concept-privacy-and-consent.md)

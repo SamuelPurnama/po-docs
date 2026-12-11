@@ -57,9 +57,9 @@ Use this when you want to keep your own feedback but remove what others said.
 
 1. On the main page, tap the person icon at the top right. The You page opens.
 
-   ![The When Po listens section of the You page, with the Mute at night row marked 2](images/you-mute-at-night.png)
+   ![The When Po listens section of the You page, with the Mute at night row marked 1](images/you-mute-at-night.png)
 
-2. Under **When Po listens**, tap **Mute at night** **(2)**. The **Mute at night** settings open.
+2. Under **When Po listens**, tap **Mute at night** **(1)**. The **Mute at night** settings open.
 3. Turn on **Mute recordings at night**.
 4. Set **From** and **To** to your night hours. The default is 10:00 PM to 7:00 AM. The **Mute at night** row now shows your hours instead of **Off**.
 
@@ -71,9 +71,9 @@ By default, Po keeps recordings on your iPhone until you delete them. You can ha
 
 1. On the You page, under **Privacy**, tap **What Po saves**.
 
-   ![The Recordings section of What Po saves, with the Keep recordings for row marked 2](images/saves-keep-recordings.png)
+   ![The Recordings section of What Po saves, with the Keep recordings for row marked 1](images/saves-keep-recordings.png)
 
-2. Under **Recordings**, tap **Keep recordings for** **(2)**, then choose a time: 6 hours, 12 hours, 24 hours, 2 days, 3 days, or Always. Po deletes each recording when its time is up. The words and feedback stay.
+2. Under **Recordings**, tap **Keep recordings for** **(1)**, then choose a time: 6 hours, 12 hours, 24 hours, 2 days, 3 days, or Always. Po deletes each recording when its time is up. The words and feedback stay.
 
 ### To Stop Sending Audio Off Your iPhone
 
@@ -91,12 +91,12 @@ By default, Po keeps recordings on your iPhone until you delete them. You can ha
 
 ## Deleting Everything
 
-You can delete everything Po keeps on this iPhone, or delete your account as well.
+You can delete everything Po keeps on your iPhone, or delete your account as well.
 
 | You want to | Do this | Result |
 |---|---|---|
-| Delete everything on this iPhone, but keep your account | On the You page, under **Account**, tap **Delete everything**, then **Delete everything and sign out**. | Every recording, word, talk, clip, and your voice print are deleted. Po signs you out. |
-| Delete your account and its data on Po's server | On the You page, under **Account**, tap **Delete account**. Optionally choose a reason, then tap **Delete account** to confirm. | Your account, its server data, and everything on this iPhone are deleted. |
+| Delete everything on your iPhone, but keep your account | On the You page, under **Account**, tap **Delete everything**, then **Delete everything and sign out**. | Every recording, word, talk, clip, and your voice print are deleted. Po signs you out. |
+| Delete your account and its data on Po's server | On the You page, under **Account**, tap **Delete account**. Optionally choose a reason, then tap **Delete account** to confirm. | Your account, its server data, and everything on your iPhone are deleted. |
 
 ## Result
 

@@ -14,7 +14,7 @@ The documentation has three parts. Read Part 1 to understand Po, use Part 2 when
 
 | Part | What it gives you | Start here |
 |---|---|---|
-| **Part 1 · Conceptual Overview** | What Po is, how it works, the speaking skills it looks at, what its scores mean, and how it handles your privacy. Read it once, before your first recording. | [What Is Po?](concept-what-is-po.md) |
+| **Part 1 · Conceptual Overview** | What Po is, how it works, how it handles your privacy, the speaking skills it looks at, and what its scores mean. Read it once, before your first recording. | [What Is Po?](concept-what-is-po.md) |
 | **Part 2 · Task Documentation** | Step-by-step instructions with screenshots: installing Po, setting it up, recording a talk, reviewing feedback, practicing for a talk, keeping talks private, and choosing notifications. | [Overview of Tasks](task-index.md) |
 | **Part 3 · Reference** | Quick answers: common questions, how to fix problems, and what changed in each version. | [Reference](reference.md) |
 

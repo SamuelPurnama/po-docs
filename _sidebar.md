@@ -5,10 +5,10 @@
 * **Part 1 · Conceptual Overview**
   * [What Is Po?](concept-what-is-po.md)
   * [How Po Works](concept-how-po-works.md)
+  * [Privacy and Consent](concept-privacy-and-consent.md)
   * [Understanding the Elements of Spoken Communication](concept-speaking-elements.md)
   * [Core Concepts](concept-core-concepts.md)
   * [Main Parts of Po](concept-parts-of-po.md)
-  * [Privacy and Consent](concept-privacy-and-consent.md)
 
 * **Part 2 · Task Documentation**
   * [Overview of Tasks](task-index.md)
@@ -31,4 +31,4 @@
   * [Overview of Reference](reference.md)
   * [Frequently Asked Questions](reference-faq.md)
   * [Troubleshooting](reference-troubleshooting.md)
-  * [Changelog](reference-changelog.md)
+  * [Release Notes](reference-release-notes.md)

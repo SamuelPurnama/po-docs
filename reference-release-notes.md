@@ -1,8 +1,8 @@
-# Changelog
+# Release Notes
 
 <span class="audience">Part 3 · Reference · For: Po users</span>
 
-*Applies to: Po 1.0 to 1.7 · Last updated: December 4, 2026*
+*Applies to: Po 1.0 to 1.7 · Last updated: December 10, 2026*
 
 What changed in each version of Po, newest first. Every change is labeled **New** (something you can now do), **Changed** (something that works differently), or **Fixed** (a problem that no longer happens). Dates are when each version was finished. TestFlight may offer it a day or two later.
 

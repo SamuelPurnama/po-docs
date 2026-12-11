@@ -8,13 +8,13 @@ Besides coaching cards, every talk you record on your iPhone has two more sectio
 
 You need:
 
-- A talk recorded on this iPhone.
+- A talk recorded on your iPhone.
 - To know the six delivery measures. See [Understanding the Elements of Spoken Communication](concept-speaking-elements.md).
 
 ## To Check How You Sounded
 
 1. Open a talk from the main page.
-2. Scroll down past the coaching cards to **How it sounded**. Five bars show your **PACE**, **PAUSES**, **TONE**, **STRESS**, and **RHYTHM**. The shaded part of each bar is easy for listeners, and the dot is you. The words on the right, such as **Comfortable** or **In good places**, sum up each one.
+2. Scroll down past the coaching cards to **How it sounded**. Five bars show your **PACE**, **PAUSES**, **TONE**, **STRESS**, and **RHYTHM**. The green shaded part of each bar, labeled **easy for listeners**, is the range most listeners find comfortable to follow. The dot shows where you were: inside the green part means that element was easy to follow, and outside it means it may have been harder, for example **On the fast side** for pace. The words on the right, such as **Comfortable** or **In good places**, sum up each one.
 
    ![How it sounded, with five bars and a verdict next to each, above the Recording and transcript card](images/talk-how-it-sounded.png)
 
@@ -30,11 +30,11 @@ If the section says "There was too little talking here to say anything about pac
 
 1. Scroll to the card labeled **RECORDING AND TRANSCRIPT** **(1)**.
 
-   ![The Recording and transcript card with three parts marked: 1, the card title; 2, the play button; 4, the Graph button](images/talk-recording-card.png)
+   ![The Recording and transcript card with three parts marked: 1, the card title; 2, the play button; 3, the Graph button](images/talk-recording-card.png)
 
 2. Tap the play button **(2)**. The talk plays from the beginning, the time counts up (for example, **0:12 / 1:30**), and a line of captions shows the words as they are spoken.
 3. Tap the button again to pause.
-4. Optional: To see your voice as a picture, tap **Graph** **(4)**. The graph shows your pitch, your loudness, and your pauses over time. Tap any point on the graph to jump there, and pinch to zoom in. Tap **Hide the graph** to close it.
+4. Optional: To see your voice as a graph, tap **Graph** **(3)**. The graph shows your pitch, your loudness, and your pauses over time. Tap any point on the graph to jump there, and pinch to zoom in. Tap **Hide the graph** to close it.
 
 ## To Read the Transcript
 

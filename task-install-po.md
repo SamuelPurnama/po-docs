@@ -9,7 +9,7 @@ Po is in beta, so you install it through **TestFlight**, Apple's app for testing
 You need:
 
 - An iPhone with iOS 26 or later
-- An Apple Account signed in on the iPhone
+- An Apple Account signed in on your iPhone
 - An internet connection
 - The Po beta link, or access to [www.pospeech.com](https://www.pospeech.com) on your iPhone
 

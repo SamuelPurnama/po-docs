@@ -27,9 +27,9 @@ You can start a practice in three ways. Choose the one that fits what you want t
 
    The **Practice** page opens.
 
-   ![The Practice page, with the What do you want to practice? box marked 2](images/practice-page-start.png)
+   ![The Practice page, with the What do you want to practice? box marked 1](images/practice-page-start.png)
 
-2. Tap **What do you want to practice?** **(2)**. The **Planning Mode** page shows how a practice works, in three steps.
+2. Tap **What do you want to practice?** **(1)**. The **Planning Mode** page shows how a practice works, in three steps.
 3. Tap **Start planning**. A chat with Po opens, and Po asks what talk is coming up and who it's with.
 
    ![The practice chat, where Po asks: What talk is coming up, and who is it with? One line is fine. Below it are four answers to tap, such as Job interview on Friday.](images/practice-chat.png)
@@ -59,9 +59,9 @@ The Practice page suggests habits worth working on, under **WORK ON HABITS FROM 
 ### To Practice a Moment from a Coaching Card
 
 1. Open a conversation and tap a coaching card under **Work on these** to open it.
-2. At the bottom of the card, tap **Practice this** **(2)**. The same practice page opens, showing the moment from that conversation.
+2. At the bottom of the card, tap **Practice this** **(1)**. The same practice page opens, showing the moment from that conversation.
 
-   ![The bottom of an open card, with the Practice this button marked 2](images/talk-card-practice-this.png)
+   ![The bottom of an open card, with the Practice this button marked 1](images/talk-card-practice-this.png)
 
 3. Tap **Start practice**.
 

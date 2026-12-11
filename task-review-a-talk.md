@@ -38,12 +38,12 @@ Under **Work on these**, each card is one thing to work on. The most important c
 
 1. Tap the first card. The card opens.
 
-   ![An open card titled Goals too big for now, with four parts marked: 2, Why it's bad; 3, When it happened; 4, Evidence; 5, the Next time box](images/talk-card-marked.png)
+   ![An open card titled Goals too big for now, with four parts marked: 1, Why it's bad; 2, When it happened; 3, Evidence; 4, the Next time box](images/talk-card-marked.png)
 
-2. Read **Why it matters** (or **Why it's bad** on a PRIORITY card) **(2)** to understand how this moment affected your message.
-3. Look at **WHEN IT HAPPENED** **(3)**. Each numbered dot on the timeline is one moment in the talk.
-4. Under **EVIDENCE** **(4)**, tap a moment to open it. Your words appear in a box labeled **WHAT YOU SAID**, and the words that caused the problem are highlighted in yellow.
-5. Read the green **Next time** box **(5)**. It gives one thing to try and an example sentence you can say.
+2. Read **Why it matters** (or **Why it's bad** on a PRIORITY card) **(1)** to understand how this moment affected your message.
+3. Look at **WHEN IT HAPPENED** **(2)**. Each numbered dot on the timeline is one moment in the talk.
+4. Under **EVIDENCE** **(3)**, tap a moment to open it. Your words appear in a box labeled **WHAT YOU SAID**, and the words that caused the problem are highlighted in yellow.
+5. Read the green **Next time** box **(4)**. It gives one thing to try and an example sentence you can say.
 6. To close the card, tap its title again.
 
 ## Checking a Moment
@@ -71,9 +71,9 @@ Sometimes Po writes down the wrong word, and the feedback is about something you
 ### To Practice a Moment Right Away (Optional)
 
 1. Open a coaching card.
-2. At the bottom of the card, tap **Practice this** **(2)**.
+2. At the bottom of the card, tap **Practice this** **(1)**.
 
-   ![The bottom of an open card, with the Practice this button marked 2](images/talk-card-practice-this.png)
+   ![The bottom of an open card, with the Practice this button marked 1](images/talk-card-practice-this.png)
 
    Po prepares a short practice based on that moment. See [Practicing for an Upcoming Talk](task-practice.md).
 

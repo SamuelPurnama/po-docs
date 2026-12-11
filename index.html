@@ -42,20 +42,17 @@
     .markdown-section p.tip:before { background-color: var(--theme-color); }
     .markdown-section p.warn { background: var(--po-paper); border-left: 4px solid #c9c6bb; border-radius: 4px; }
 
-    /* Heading levels, each different at a glance:
+    /* Heading levels, kept plain but different at a glance:
        page title  = large serif
-       section     = bold, on a shaded band with a maroon bar at the left
-       subsection  = smaller maroon text, indented with its content behind a thin line */
+       section     = bold, dark, mid-size
+       subsection  = smaller maroon text, indented with its content */
     .markdown-section h1 { font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
       font-size: 2.5rem; font-weight: 600; letter-spacing: -.01em; margin-bottom: .5rem; }
-    .markdown-section h2 { font-size: 1.4rem; font-weight: 700; margin: 3rem 0 1rem;
-      padding: .45rem .8rem; background: var(--po-paper); border-left: 5px solid var(--theme-color);
-      border-radius: 0 6px 6px 0; }
+    .markdown-section h2 { font-size: 1.5rem; font-weight: 700; margin: 3rem 0 .9rem; }
     .markdown-section h3 { font-size: 1.08rem; font-weight: 700; margin: 0 0 .4rem; color: var(--theme-color); }
     .markdown-section h1 a span, .markdown-section h2 a span { color: #2b2b28; }
     .markdown-section h3 a span { color: var(--theme-color); }
-    .markdown-section .subsection { margin: 1.6rem 0 0 .4rem; padding-left: 1.1rem;
-      border-left: 2px solid #e3e1da; }
+    .markdown-section .subsection { margin: 1.6rem 0 0 1.25rem; }
     .markdown-section h2 + .subsection { margin-top: 1rem; }
 
     .markdown-section table { display: table; width: 100%; }
